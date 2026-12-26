@@ -1,0 +1,21 @@
+# The interface of a criterion of openanet, for whoever writes one and whoever runs it ([../SPEC.md](../SPEC.md)).
+[package]
+namespace   = "openlifa"
+name        = "openanet-criterion"
+version     = "0.1.0"
+description = "The interface of a criterion of openanet, described by openidl"
+license     = "Apache-2.0"
+authors     = ["OpenLifa", "Sunrisepeak"]
+repo        = "https://github.com/openlifa/openanet"
+
+[targets.openanet-criterion]
+kind = "lib"
+
+[build]
+sources = []
+
+[dependencies]
+openlifa.openidl = "0.2.1"
+
+[build-dependencies]
+openlifa.openidl-gen = "0.2.1"
