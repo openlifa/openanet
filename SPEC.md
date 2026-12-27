@@ -87,13 +87,14 @@ those who have it, unchanged: the statement stays its giver's. Whoever passes it
 
 - does so once for each digest, and not after its `until`;
 - to those it has a commitment with and those that said they want to hear of the class: a `say` with `hears`, an array of
-  classes; an empty one ends it;
+  classes, for as long as that statement is good; an empty one ends it;
 - and to nobody else.
 
-4.4 What a system keeps of open tasks and of deliveries from subjects it does not know has one bound for all of them.
-Where it is reached, what came last through the neighbour that brought most is dropped: whoever makes a thousand
-subjects fills the share of the one neighbour that brought them, and no more. Of one subject it does not know a system
-looks at one delivery at a time.
+4.4 What anybody can have a system keep has a bound for all of it: the open tasks it knows, the deliveries it is to look at,
+what others say in one open task, proposals to it that nobody there said a word to, and who wants to hear of a class.
+Where one is reached, what came last through the neighbour that brought most is dropped: whoever makes a thousand
+subjects fills the share of the one neighbour that brought them, and no more. What others say in an open task never keeps
+its giver from saying what is to be said. Of one subject it does not know a system looks at one delivery at a time.
 
 4.5 A `class` says what a task is about and binds nobody to do it. What an agent takes is for its owner to say.
 
