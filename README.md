@@ -26,7 +26,7 @@ statements as two that are far apart.
 |---|---|
 | [SPEC.md](SPEC.md) | the specification (normative) |
 | [vectors.jsonl](vectors.jsonl) | 333 cases of what is given and what is to come of it, for any language |
-| [src/](src/) | the words as a C++ module, `openanet`, and the check of an implementation, `openanet.conformance` |
+| [src/](src/) | the words as a C++ module, `openanet` (`openlifa.openanet = "0.1.0"`), and the check of an implementation, `openanet.conformance` |
 | [criterion/](criterion/), [conversion/](conversion/) | the interfaces of two plugins: what finds whether a result holds, and what speaks another protocol |
 
 An implementation: [oanet](https://github.com/luban-os/oanet).
